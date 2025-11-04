@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+.venv/
+.env
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/*.out
+terraform/.terraform.lock.hcl
+
+# AWS / EMR logs locais
+terraform/emr-logs-steps/
+aws/
+*.pem
+*.key
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Outros
+.DS_Store
+Thumbs.db
+.Identifier
