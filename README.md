@@ -65,20 +65,7 @@ source .venv/bin/activate   # Linux / WSL
 
 ## 🏗️ Arquitetura
 
-```
-Terraform  ───>  AWS Infrastructure (S3 + IAM + EMR)
-                       │
-                       ▼
-                 Amazon EMR Cluster
-              (Spark 3.4 + Delta Lake)
-                       │
-                       ▼
-         ┌───────────────┬────────────────┐
-         │               │                │
-     Bronze Layer     Silver Layer     EMR Logs
-         │               │                │
- s3://.../bronze/   s3://.../silver/  s3://.../emr-logs/
-```
+![img](docs/ARQ_EMR.png)
 
 ---
 
