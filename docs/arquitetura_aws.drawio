@@ -1,0 +1,79 @@
+<mxfile host="drawio-skill" agent="diagram-ir" version="3.0.0">
+  <diagram id="system" name="System">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aws_security_group.emr_sg" value="emr_sg" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#232F3E;fillColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.checklist_security;" vertex="1" parent="1" data-model-id="aws_security_group.emr_sg" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_sg" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="60" y="80" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_emr_cluster.emr" value="emr" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.emr;" vertex="1" parent="1" data-model-id="aws_emr_cluster.emr" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="290" y="80" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_role.emr_service_role" value="emr_service_role" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.role;" vertex="1" parent="1" data-model-id="aws_iam_role.emr_service_role" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_service_role" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="520" y="80" width="78" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_role_policy_attachment.emr_service_policy_attach" value="emr_service_policy_attach" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.role;" vertex="1" parent="1" data-model-id="aws_iam_role_policy_attachment.emr_service_policy_attach" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_service_policy_attach" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="750" y="80" width="78" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_role.emr_ec2_role" value="emr_ec2_role" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.role;" vertex="1" parent="1" data-model-id="aws_iam_role.emr_ec2_role" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_ec2_role" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="60" y="230" width="78" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_role_policy_attachment.emr_ec2_policy_attach" value="emr_ec2_policy_attach" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.role;" vertex="1" parent="1" data-model-id="aws_iam_role_policy_attachment.emr_ec2_policy_attach" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_ec2_policy_attach" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="290" y="230" width="78" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_policy.data_lake_s3_policy" value="data_lake_s3_policy" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;" vertex="1" parent="1" data-model-id="aws_iam_policy.data_lake_s3_policy" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="data_lake_s3_policy" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="520" y="230" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_role_policy_attachment.emr_s3_access_attach" value="emr_s3_access_attach" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.role;" vertex="1" parent="1" data-model-id="aws_iam_role_policy_attachment.emr_s3_access_attach" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_s3_access_attach" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="750" y="230" width="78" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_iam_instance_profile.emr_ec2_instance_profile" value="emr_ec2_instance_profile" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.i3en;" vertex="1" parent="1" data-model-id="aws_iam_instance_profile.emr_ec2_instance_profile" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="emr_ec2_instance_profile" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="60" y="380" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_s3_bucket.data_lake_bucket" value="data_lake_bucket" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" vertex="1" parent="1" data-model-id="aws_s3_bucket.data_lake_bucket" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="data_lake_bucket" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="290" y="380" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_s3_bucket_public_access_block.block" value="block" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.simple_storage_service_directory_bucket;" vertex="1" parent="1" data-model-id="aws_s3_bucket_public_access_block.block" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="block" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="520" y="380" width="75" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_s3_bucket_versioning.versioning" value="versioning" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.simple_storage_service_directory_bucket;" vertex="1" parent="1" data-model-id="aws_s3_bucket_versioning.versioning" data-kind="service" data-properties="{}" data-source-properties="{}" data-source-label="versioning" data-provenance="{&quot;path&quot;:&quot;/home/manoel/projeto-data-lakehouse-acoes/terraform&quot;,&quot;importer&quot;:&quot;terraform&quot;}">
+          <mxGeometry x="750" y="380" width="75" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-0" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_emr_cluster.emr" target="aws_iam_instance_profile.emr_ec2_instance_profile" data-model-id="aws_emr_cluster.emr--aws_iam_instance_profile.emr_ec2_instance_profile" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_emr_cluster.emr" target="aws_iam_role.emr_service_role" data-model-id="aws_emr_cluster.emr--aws_iam_role.emr_service_role" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-2" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_emr_cluster.emr" target="aws_security_group.emr_sg" data-model-id="aws_emr_cluster.emr--aws_security_group.emr_sg" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-3" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_iam_instance_profile.emr_ec2_instance_profile" target="aws_iam_role.emr_ec2_role" data-model-id="aws_iam_instance_profile.emr_ec2_instance_profile--aws_iam_role.emr_ec2_role" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-4" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_iam_policy.data_lake_s3_policy" target="aws_s3_bucket.data_lake_bucket" data-model-id="aws_iam_policy.data_lake_s3_policy--aws_s3_bucket.data_lake_bucket" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-5" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_iam_role_policy_attachment.emr_ec2_policy_attach" target="aws_iam_role.emr_ec2_role" data-model-id="aws_iam_role_policy_attachment.emr_ec2_policy_attach--aws_iam_role.emr_ec2_role" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-6" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_iam_role_policy_attachment.emr_s3_access_attach" target="aws_iam_policy.data_lake_s3_policy" data-model-id="aws_iam_role_policy_attachment.emr_s3_access_attach--aws_iam_policy.data_lake_s3_policy" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-7" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_iam_role_policy_attachment.emr_s3_access_attach" target="aws_iam_role.emr_ec2_role" data-model-id="aws_iam_role_policy_attachment.emr_s3_access_attach--aws_iam_role.emr_ec2_role" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-8" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_iam_role_policy_attachment.emr_service_policy_attach" target="aws_iam_role.emr_service_role" data-model-id="aws_iam_role_policy_attachment.emr_service_policy_attach--aws_iam_role.emr_service_role" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-9" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_s3_bucket_public_access_block.block" target="aws_s3_bucket.data_lake_bucket" data-model-id="aws_s3_bucket_public_access_block.block--aws_s3_bucket.data_lake_bucket" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="aws_s3_bucket_versioning.versioning" target="aws_s3_bucket.data_lake_bucket" data-model-id="aws_s3_bucket_versioning.versioning--aws_s3_bucket.data_lake_bucket" data-kind="relation" data-properties="{}" data-source-properties="{}" data-source-label="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

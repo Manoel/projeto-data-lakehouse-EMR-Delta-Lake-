@@ -30,3 +30,7 @@ aws/
 .DS_Store
 Thumbs.db
 .Identifier
+
+# Claude Code
+.claude/
+
